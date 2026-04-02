@@ -313,6 +313,7 @@ p {
 	padding: 30px;
 	border-radius: 15px;
 	height: 100%;
+
 	border: 1px #DDD4FF solid;
 	transition: .6s;
 }
@@ -341,6 +342,9 @@ p {
 
 .case-study{
 	background: #FCFAFF;
+}
+.case-study .col-lg-4{
+	margin-bottom: 30px;
 }
 .portfolio-box img{
 	width: 100%;
@@ -518,3 +522,198 @@ p {
 	width: 70%;
 	margin: 0 auto;
 }
+
+  .bpo-header {
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+    
+    .bpo-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        color: #fff;
+        letter-spacing: -0.02em;
+    }
+    
+    .bpo-subtitle {
+        font-size: 1.125rem;
+        color: #94a3b8;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.6;
+    }
+    
+    /* Grid matches "My Core Expertise" grid layout */
+    .bpo-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+    
+    /* Card styling exactly matches site's cards (from "My Core Expertise" and "Selected Product Initiatives") */
+    .bpo-card {
+        background: #412DE8;
+        border: 1px solid #1f2937;
+        border-radius: 0.75rem;
+        padding: 2rem;
+        transition: all 0.3s ease;
+        height: 100%;
+    }
+    
+    .bpo-card:hover {
+        transform: translateY(-4px);
+        border-color: #3b82f6;
+        box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.3);
+    }
+    
+    /* Featured card variation for Kanban (subtle highlight) */
+    .bpo-card-featured {
+        background: linear-gradient(135deg, #111827 0%, #0f172a 100%);
+        border-color: #3b82f6;
+    }
+    
+    /* Icon styling - matches site's icon presentation */
+    .bpo-icon {
+        margin-bottom: 1.5rem;
+    }
+    
+    .bpo-icon svg {
+        width: 2.5rem;
+        height: 2.5rem;
+        color: #3b82f6;
+    }
+    
+    /* Card title matches site's card heading style */
+    .bpo-card-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        color: #fff;
+        letter-spacing: -0.01em;
+    }
+    
+    /* Text styling matches site's body text */
+    .bpo-text {
+        color: #9ca3af;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+        font-size: 0.95rem;
+    }
+    
+    .bpo-text-strong {
+        color: #60a5fa;
+        font-weight: 600;
+    }
+    
+    /* Badge/tag styling matches site's tag style (e.g., "Role: Product Owner" styling) */
+    .bpo-badge-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+    }
+    
+    .bpo-badge {
+        background: rgba(59, 130, 246, 0.1);
+        border: 1px solid rgba(59, 130, 246, 0.2);
+        padding: 0.25rem 0.75rem;
+        border-radius: 2rem;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: #60a5fa;
+    }
+    
+    /* Metrics/outcomes row - matches site's stats display (e.g., "18+ Years" section) */
+    .bpo-outcomes {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        margin-top: 2rem;
+        padding-top: 2rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    
+    .bpo-outcome-item {
+        flex: 1;
+        text-align: center;
+        padding: 1rem;
+            background: rgb(247, 245, 255);
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+    border: 1px solid rgb(221, 212, 255);
+    }
+    
+    .bpo-outcome-number {
+        display: block;
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: #000;
+        margin-bottom: 0.5rem;
+    }
+    
+    .bpo-outcome-label {
+        font-size: 0.8rem;
+        color: #9ca3af;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+    
+    /* Spacing utility */
+    .bpo-mt-2 {
+        margin-top: 1rem;
+    }
+    
+    /* ===== RESPONSIVE (Matches site's breakpoints) ===== */
+    @media (max-width: 768px) {
+        .bpo-section {
+            padding: 3rem 0;
+        }
+        
+        .bpo-title {
+            font-size: 1.875rem;
+        }
+        
+        .bpo-subtitle {
+            font-size: 1rem;
+        }
+        
+        .bpo-grid {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+        
+        .bpo-card {
+            padding: 1.5rem;
+        }
+        
+        .bpo-card-title {
+            font-size: 1.25rem;
+        }
+        
+        .bpo-outcomes {
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .bpo-outcome-item {
+            padding: 0.75rem;
+        }
+        
+        .bpo-outcome-number {
+            font-size: 1.5rem;
+        }
+    }
+    
+    @media (max-width: 640px) {
+        .bpo-container {
+            padding: 0 1rem;
+        }
+        
+        .bpo-badge-group {
+            gap: 0.5rem;
+        }
+    }

@@ -52,6 +52,12 @@
 .hero-content{
     padding-top: 50px;
 }
+.about-page-content h3{
+    font-size: 30px;
+}
+.about-padd{
+    padding-right: 0;
+}
 .hero-text h1{
     font-size: 30px;
 }
